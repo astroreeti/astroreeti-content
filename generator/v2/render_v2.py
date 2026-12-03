@@ -13,22 +13,26 @@ def beat_html(b,first):
     if b.get("kicker"): out.append(f'<div class="kicker">{b["kicker"]}</div>')
     cls=b.get("k","line")
     out.append(f'<div class="{cls}">{b["t"]}</div>')
+    if b.get("handle"): out.append(f'<div class="handle2">AstroReeti &nbsp;·&nbsp; {b["handle"]}</div>')
     if b.get("sm"): out.append(f'<div class="sm">{b["sm"]}</div>')
+    if b.get("qr"):
+        qr=(HERE.parent/"assets"/"qr_playstore.png").resolve()
+        out.append(f'<div class="qrb"><div class="badge"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="16" stroke="#FFD470" stroke-width="1.8"/><path d="M13 9.5 L25 17 L13 24.5 Z" fill="#FFD470"/></svg><span>GET IT ON<br><b>Google Play</b></span></div><img src="file://{qr}"><div class="qc">SCAN TO INSTALL &middot; ASTROREETI</div></div>')
     if b.get("chip"): out.append(f'<div class="chip">{b["chip"]}</div>')
     return "".join(out)
 SPEC_V2={}
 def secs(b,first):
     words=len(TAG.sub(" "," ".join(str(b.get(k,"")) for k in ("kicker","t","sm","chip"))).split())
-    return max(3.2, min(5.4, words/2.6+1.2)) if 'scene' in SPEC_V2 else max(2.2 if not first else 2.4, min(5.2, words/2.7+1.0))
+    return (4.0 if b.get('cta') else max(3.0, min(5.0, words/3.0+0.9))) if 'scene' in SPEC_V2 else max(2.2 if not first else 2.4, min(5.2, words/2.7+1.0))
 def main(post):
     post=pathlib.Path(post); spec=json.loads((post/"spec.json").read_text())
     v2=spec["v2"]; SPEC_V2.clear(); SPEC_V2.update(v2); beats=v2["beats"]; bgname=v2.get("bg","indigo")
     durs=[secs(b,i==0) for i,b in enumerate(beats)]
     total=sum(durs)
-    assert 12<=total<=40, f"total {total:.1f}s out of range"
+    assert 12<=total<=50, f"total {total:.1f}s out of range"
     for b in beats:
         if b.get("kicker"): pass
-    payload=[{"html":beat_html(b,i==0),"ms":int(durs[i]*1000),"kicker":bool(b.get("kicker"))} for i,b in enumerate(beats)]
+    payload=[{"html":beat_html(b,i==0),"ms":int(durs[i]*1000),"kicker":bool(b.get("kicker")),"cta":bool(b.get("cta"))} for i,b in enumerate(beats)]
     tpl=(HERE/"template_v2.html").read_text().replace("__FONTDIR__",str((HERE.parent/"fonts").resolve())).replace("__BEATS__",json.dumps(payload)).replace("__SCENE__",json.dumps(SC.S.get(v2.get("scene",""),"")))
     hf=post/"_v2.html"; hf.write_text(tpl); fr=post/"_frames"; fr.mkdir(exist_ok=True)
     n=int(round(total*FPS))

@@ -35,6 +35,14 @@
     "k": "big",
     "chip": "Save this",
     "sm": "Astrology is not diagnosis or treatment. See a doctor"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +68,14 @@
    "h2": "Then fix the routine: sleep, food, one rest day"
   },
   {
+   "h2": "Check the <em>body</em> first.<br>The chart second"
+  },
+  {
    "icon": "moon",
-   "h2": "Check the <em>body</em> first.<br>The chart second",
-   "body": "Save this",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

@@ -33,8 +33,15 @@
    {
     "t": "A chart can show the <em>friction</em>.<br>You choose the response",
     "k": "big",
-    "chip": "Send to someone who needs this",
-    "sm": "Guidance, not a prediction"
+    "chip": "Send to someone who needs this"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +67,14 @@
    "h2": "Bring both families to one table, calmly, with facts"
   },
   {
+   "h2": "A chart can show the <em>friction</em>.<br>You choose the response"
+  },
+  {
    "icon": "moon",
-   "h2": "A chart can show the <em>friction</em>.<br>You choose the response",
-   "body": "Send to someone who needs this",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

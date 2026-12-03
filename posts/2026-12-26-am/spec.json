@@ -33,8 +33,15 @@
    {
     "t": "Let the chart add <em>timing</em>.<br>Let facts decide",
     "k": "big",
-    "chip": "Save this",
-    "sm": "Guidance, not a prediction"
+    "chip": "Save this"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +67,14 @@
    "h2": "Run a <em>6-month plan</em>: documents, funds, one job lead"
   },
   {
+   "h2": "Let the chart add <em>timing</em>.<br>Let facts decide"
+  },
+  {
    "icon": "moon",
-   "h2": "Let the chart add <em>timing</em>.<br>Let facts decide",
-   "body": "Save this",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

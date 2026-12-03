@@ -34,7 +34,15 @@
     "t": "Use the chart for <em>timing</em>.<br>Use numbers for <em>decisions</em>",
     "k": "big",
     "chip": "Save this",
-    "sm": "Not financial advice. No yoga guarantees wealth"
+    "sm": "Not financial advice"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +68,14 @@
    "h2": "Cut costs, protect the core, <em>decide with numbers</em>"
   },
   {
+   "h2": "Use the chart for <em>timing</em>.<br>Use numbers for <em>decisions</em>"
+  },
+  {
    "icon": "moon",
-   "h2": "Use the chart for <em>timing</em>.<br>Use numbers for <em>decisions</em>",
-   "body": "Save this",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

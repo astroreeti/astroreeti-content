@@ -33,8 +33,15 @@
    {
     "t": "A plateau can be<br>a <em>runway</em>",
     "k": "big",
-    "chip": "Send to a colleague",
-    "sm": "Guidance, not a prediction"
+    "chip": "Send to a colleague"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +67,14 @@
    "h2": "Ask your manager for <em>bigger scope</em>, not just a raise"
   },
   {
+   "h2": "A plateau can be<br>a <em>runway</em>"
+  },
+  {
    "icon": "moon",
-   "h2": "A plateau can be<br>a <em>runway</em>",
-   "body": "Send to a colleague",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

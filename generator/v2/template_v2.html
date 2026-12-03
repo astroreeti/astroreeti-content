@@ -21,6 +21,14 @@ body.sc .big{font-size:54px;line-height:1.28}
 body.sc .sm{font-size:28px;margin-top:18px}
 body.sc .chip{font-size:30px;margin-top:24px;padding:12px 28px}
 body.sc .kicker{font-size:28px;margin-bottom:14px}
+body.cta #scene{display:none}
+body.cta #stage{top:170px;bottom:250px}
+.handle2{font-family:'PoppinsM';font-size:34px;color:#FFD470;margin-top:20px;text-shadow:0 3px 14px rgba(0,0,0,.75)}
+.qrb{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.qrb .badge{display:flex;align-items:center;gap:12px;font-family:'PoppinsM';font-size:22px;line-height:1.25;text-align:left;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.qrb .badge b{font-size:28px;color:#FFD470}
+.qrb img{width:290px;height:290px;border-radius:22px;box-shadow:0 8px 34px rgba(0,0,0,.6)}
+.qrb .qc{font-family:'PoppinsM';font-size:22px;letter-spacing:.1em;color:#F4EBD8}
 #top{position:absolute;left:0;right:0;top:0;height:150px}
 #bar{position:absolute;left:44px;right:44px;top:62px;height:6px;border-radius:3px;background:rgba(255,255,255,.22)}
 #fill{height:100%;width:0;border-radius:3px;background:#FFD470}
@@ -38,7 +46,7 @@ function eo(p){return 1-Math.pow(1-p,3)}
 function ob(p){var c1=1.7,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)}
 window.renderAtTime=function(t){
  var i=BEATS.length-1;for(;i>0;i--){if(t>=STARTS[i])break}
- if(i!==cur){st.innerHTML=BEATS[i].html;cur=i}
+ if(i!==cur){st.innerHTML=BEATS[i].html;cur=i;document.body.classList.toggle('cta',!!BEATS[i].cta)}
  var lt=t-STARTS[i],b=BEATS[i];
  var kids=st.children;
  for(var k=0;k<kids.length;k++){

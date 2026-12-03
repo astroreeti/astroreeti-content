@@ -33,8 +33,15 @@
    {
     "t": "Choose the <em>person</em>,<br>not the pressure",
     "k": "big",
-    "chip": "Send to someone engaged",
-    "sm": "Guidance, not a prediction"
+    "chip": "Send to someone engaged"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +67,14 @@
    "h2": "The chart adds <em>context</em>. These questions add clarity"
   },
   {
+   "h2": "Choose the <em>person</em>,<br>not the pressure"
+  },
+  {
    "icon": "moon",
-   "h2": "Choose the <em>person</em>,<br>not the pressure",
-   "body": "Send to someone engaged",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

@@ -35,6 +35,14 @@
     "k": "big",
     "chip": "Save this",
     "sm": "Not legal advice"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +68,14 @@
    "h2": "Legal paperwork first. Astrology second"
   },
   {
+   "h2": "A chart shows <em>tension</em>.<br>Documents solve it"
+  },
+  {
    "icon": "moon",
-   "h2": "A chart shows <em>tension</em>.<br>Documents solve it",
-   "body": "Save this",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

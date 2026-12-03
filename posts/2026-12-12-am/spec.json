@@ -33,8 +33,15 @@
    {
     "t": "Match the <em>people</em>,<br>not just the points",
     "k": "big",
-    "chip": "Send to someone getting married",
-    "sm": "Guidance, not a prediction"
+    "chip": "Send to someone getting married"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +67,14 @@
    "h2": "Talk money, children, family, work and space before the wedding"
   },
   {
+   "h2": "Match the <em>people</em>,<br>not just the points"
+  },
+  {
    "icon": "moon",
-   "h2": "Match the <em>people</em>,<br>not just the points",
-   "body": "Send to someone getting married",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }

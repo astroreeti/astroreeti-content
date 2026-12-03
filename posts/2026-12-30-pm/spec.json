@@ -35,6 +35,14 @@
     "k": "big",
     "chip": "Send to a friend",
     "sm": "Astrology is not diagnosis or treatment"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
    }
   ]
  },
@@ -60,10 +68,14 @@
    "h2": "If anxiety is constant, <em>talk to a professional</em>"
   },
   {
+   "h2": "A busy mind needs<br><em>structure</em>, not blame"
+  },
+  {
    "icon": "moon",
-   "h2": "A busy mind needs<br><em>structure</em>, not blame",
-   "body": "Send to a friend",
-   "handle": "@astroreeti"
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
   }
  ]
 }
