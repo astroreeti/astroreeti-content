@@ -1,0 +1,56 @@
+{
+ "topic": "Myth: Mangal Dosha ruins marriage. The fuller picture 👇",
+ "style": "v2",
+ "v2": {
+  "bg": "teal",
+  "beats": [
+   {
+    "t": "Mangal Dosha means<br>a <em>bad marriage?</em><br>Not quite.",
+    "k": "hook",
+    "kicker": "Myth vs Fact"
+   },
+   {
+    "t": "It is a placement of Mars in certain houses of the chart",
+    "k": "line"
+   },
+   {
+    "t": "Classical texts describe <em>cancellations</em> (parihara) in many charts",
+    "k": "line"
+   },
+   {
+    "t": "The 7th house, Venus and Jupiter matter just as much",
+    "k": "line"
+   },
+   {
+    "t": "Rule: never judge a chart<br>from <em>one placement</em>",
+    "k": "big",
+    "sm": "Educational, not a prediction",
+    "chip": "Send to someone who was scared by it"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Myth vs Fact",
+   "h1": "Mangal Dosha means<br>a <em>bad marriage?</em><br>Not quite.",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "It is a placement of Mars in certain houses of the chart"
+  },
+  {
+   "h2": "Classical texts describe <em>cancellations</em> (parihara) in many charts"
+  },
+  {
+   "h2": "The 7th house, Venus and Jupiter matter just as much"
+  },
+  {
+   "icon": "moon",
+   "h2": "Rule: never judge a chart<br>from <em>one placement</em>",
+   "body": "Send to someone who was scared by it",
+   "handle": "@astroreeti"
+  }
+ ]
+}

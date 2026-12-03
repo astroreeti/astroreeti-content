@@ -1,0 +1,63 @@
+{
+ "topic": "Why your daily horoscope is not your Kundli 📰",
+ "style": "v2",
+ "v2": {
+  "bg": "teal",
+  "beats": [
+   {
+    "t": "Your newspaper horoscope<br>is <em>not</em> your Kundli",
+    "k": "hook",
+    "kicker": "Myth vs Fact"
+   },
+   {
+    "t": "It usually uses only one sign, so a twelfth of the world gets the <em>same line</em>",
+    "k": "line"
+   },
+   {
+    "t": "A Kundli uses your exact birth <em>date, time and place</em>",
+    "k": "line"
+   },
+   {
+    "t": "That gives your Lagna, your houses and your dasha",
+    "k": "line"
+   },
+   {
+    "t": "Same sign, <em>very different</em> charts",
+    "k": "line"
+   },
+   {
+    "t": "Specific beats generic,<br><em>every time</em>",
+    "k": "big",
+    "sm": "Educational",
+    "chip": "Save this"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Myth vs Fact",
+   "h1": "Your newspaper horoscope<br>is <em>not</em> your Kundli",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "It usually uses only one sign, so a twelfth of the world gets the <em>same line</em>"
+  },
+  {
+   "h2": "A Kundli uses your exact birth <em>date, time and place</em>"
+  },
+  {
+   "h2": "That gives your Lagna, your houses and your dasha"
+  },
+  {
+   "h2": "Same sign, <em>very different</em> charts"
+  },
+  {
+   "icon": "moon",
+   "h2": "Specific beats generic,<br><em>every time</em>",
+   "body": "Save this",
+   "handle": "@astroreeti"
+  }
+ ]
+}

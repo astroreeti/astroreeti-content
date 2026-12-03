@@ -1,0 +1,63 @@
+{
+ "topic": "Saturn is not a villain. Here is how Jyotish actually frames Shani 🪐",
+ "style": "v2",
+ "v2": {
+  "bg": "teal",
+  "beats": [
+   {
+    "t": "Is Saturn really<br>a <em>punisher?</em>",
+    "k": "hook",
+    "kicker": "Myth vs Fact"
+   },
+   {
+    "t": "In Jyotish, Shani stands for <em>discipline, time and consequences</em>",
+    "k": "line"
+   },
+   {
+    "t": "It rewards steady work and honesty",
+    "k": "line"
+   },
+   {
+    "t": "Hard periods often push you to <em>restructure</em>, not just to suffer",
+    "k": "line"
+   },
+   {
+    "t": "How it feels depends on Saturn's house and strength in <em>your</em> chart",
+    "k": "line"
+   },
+   {
+    "t": "Saturn is a <em>teacher</em>,<br>not a villain",
+    "k": "big",
+    "sm": "Educational, not a prediction",
+    "chip": "Save this"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Myth vs Fact",
+   "h1": "Is Saturn really<br>a <em>punisher?</em>",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "In Jyotish, Shani stands for <em>discipline, time and consequences</em>"
+  },
+  {
+   "h2": "It rewards steady work and honesty"
+  },
+  {
+   "h2": "Hard periods often push you to <em>restructure</em>, not just to suffer"
+  },
+  {
+   "h2": "How it feels depends on Saturn's house and strength in <em>your</em> chart"
+  },
+  {
+   "icon": "moon",
+   "h2": "Saturn is a <em>teacher</em>,<br>not a villain",
+   "body": "Save this",
+   "handle": "@astroreeti"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "topic": "What is a Lagna? The first thing to know about your chart 🔭",
+ "style": "v2",
+ "v2": {
+  "bg": "indigo",
+  "beats": [
+   {
+    "t": "Find your <em>Lagna</em><br>(ascendant)<br>in 10 seconds",
+    "k": "hook",
+    "kicker": "Chart in 30 seconds"
+   },
+   {
+    "t": "Lagna = the sign rising on the eastern horizon at your birth time",
+    "k": "line"
+   },
+   {
+    "t": "It sets your 1st house, and all 12 houses follow",
+    "k": "line"
+   },
+   {
+    "t": "Change the birth time by a few hours and <em>Lagna can change</em>",
+    "k": "line"
+   },
+   {
+    "t": "That is why exact birth time matters",
+    "k": "line"
+   },
+   {
+    "t": "Know your <em>Lagna</em><br>before anything else",
+    "k": "big",
+    "chip": "Comment your Lagna"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Chart in 30 seconds",
+   "h1": "Find your <em>Lagna</em><br>(ascendant)<br>in 10 seconds",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "Lagna = the sign rising on the eastern horizon at your birth time"
+  },
+  {
+   "h2": "It sets your 1st house, and all 12 houses follow"
+  },
+  {
+   "h2": "Change the birth time by a few hours and <em>Lagna can change</em>"
+  },
+  {
+   "h2": "That is why exact birth time matters"
+  },
+  {
+   "icon": "moon",
+   "h2": "Know your <em>Lagna</em><br>before anything else",
+   "body": "Comment your Lagna",
+   "handle": "@astroreeti"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "topic": "Sun sign vs Moon sign: which describes you better? 🌙",
+ "style": "v2",
+ "v2": {
+  "bg": "indigo",
+  "beats": [
+   {
+    "t": "Sun sign or <em>Moon sign</em>?<br>Which one is you?",
+    "k": "hook",
+    "kicker": "Chart in 30 seconds"
+   },
+   {
+    "t": "Western astrology leans on the <em>Sun sign</em>",
+    "k": "line"
+   },
+   {
+    "t": "Vedic astrology gives the <em>Moon sign (Rashi)</em> a central role",
+    "k": "line"
+   },
+   {
+    "t": "The Moon stands for mind, emotions and daily reactions",
+    "k": "line"
+   },
+   {
+    "t": "Many people recognise themselves more in the Moon sign",
+    "k": "line"
+   },
+   {
+    "t": "Check both.<br><em>Moon first.</em>",
+    "k": "big",
+    "chip": "Comment your Moon sign"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Chart in 30 seconds",
+   "h1": "Sun sign or <em>Moon sign</em>?<br>Which one is you?",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "Western astrology leans on the <em>Sun sign</em>"
+  },
+  {
+   "h2": "Vedic astrology gives the <em>Moon sign (Rashi)</em> a central role"
+  },
+  {
+   "h2": "The Moon stands for mind, emotions and daily reactions"
+  },
+  {
+   "h2": "Many people recognise themselves more in the Moon sign"
+  },
+  {
+   "icon": "moon",
+   "h2": "Check both.<br><em>Moon first.</em>",
+   "body": "Comment your Moon sign",
+   "handle": "@astroreeti"
+  }
+ ]
+}

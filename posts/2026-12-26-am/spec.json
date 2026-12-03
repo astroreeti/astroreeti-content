@@ -1,0 +1,55 @@
+{
+ "topic": "3 checks to read your career in your chart 💼",
+ "style": "v2",
+ "v2": {
+  "bg": "indigo",
+  "beats": [
+   {
+    "t": "3 checks for your<br><em>10th house</em> (career)",
+    "k": "hook",
+    "kicker": "Chart in 30 seconds"
+   },
+   {
+    "t": "1. Which sign sits on the 10th house?",
+    "k": "line"
+   },
+   {
+    "t": "2. Where is the 10th lord placed?",
+    "k": "line"
+   },
+   {
+    "t": "3. What does the <em>D-10</em> (career chart) say?",
+    "k": "line"
+   },
+   {
+    "t": "Career is read<br>in <em>layers</em>",
+    "k": "big",
+    "chip": "Save this"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Chart in 30 seconds",
+   "h1": "3 checks for your<br><em>10th house</em> (career)",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "1. Which sign sits on the 10th house?"
+  },
+  {
+   "h2": "2. Where is the 10th lord placed?"
+  },
+  {
+   "h2": "3. What does the <em>D-10</em> (career chart) say?"
+  },
+  {
+   "icon": "moon",
+   "h2": "Career is read<br>in <em>layers</em>",
+   "body": "Save this",
+   "handle": "@astroreeti"
+  }
+ ]
+}

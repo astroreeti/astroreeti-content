@@ -1,0 +1,62 @@
+{
+ "topic": "4 red flags of bad astrology 🚩",
+ "style": "v2",
+ "v2": {
+  "bg": "indigo",
+  "beats": [
+   {
+    "t": "How to spot<br><em>bad astrology</em>",
+    "k": "hook",
+    "kicker": "Chart in 30 seconds"
+   },
+   {
+    "t": "It gives you fear, not understanding",
+    "k": "line"
+   },
+   {
+    "t": "It promises guaranteed results for everything",
+    "k": "line"
+   },
+   {
+    "t": "It pushes an expensive remedy right after a scary line",
+    "k": "line"
+   },
+   {
+    "t": "Good astrology explains <em>why</em> and leaves the choice to you",
+    "k": "line"
+   },
+   {
+    "t": "Always ask for<br>the <em>reasoning</em>",
+    "k": "big",
+    "chip": "Send to a friend"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Chart in 30 seconds",
+   "h1": "How to spot<br><em>bad astrology</em>",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "It gives you fear, not understanding"
+  },
+  {
+   "h2": "It promises guaranteed results for everything"
+  },
+  {
+   "h2": "It pushes an expensive remedy right after a scary line"
+  },
+  {
+   "h2": "Good astrology explains <em>why</em> and leaves the choice to you"
+  },
+  {
+   "icon": "moon",
+   "h2": "Always ask for<br>the <em>reasoning</em>",
+   "body": "Send to a friend",
+   "handle": "@astroreeti"
+  }
+ ]
+}

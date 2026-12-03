@@ -1,0 +1,56 @@
+{
+ "topic": "Rahu and Ketu are not evil. What they really are 🌑",
+ "style": "v2",
+ "v2": {
+  "bg": "teal",
+  "beats": [
+   {
+    "t": "Rahu and Ketu are<br><em>not</em> evil planets",
+    "k": "hook",
+    "kicker": "Myth vs Fact"
+   },
+   {
+    "t": "They are <em>lunar nodes</em>: points where the Moon's orbit crosses the Sun's path in the sky",
+    "k": "line"
+   },
+   {
+    "t": "Rahu is linked to <em>craving</em>. Ketu to <em>detachment</em>",
+    "k": "line"
+   },
+   {
+    "t": "Whether they help depends on house, sign and dasha",
+    "k": "line"
+   },
+   {
+    "t": "They are <em>amplifiers</em>,<br>not curses",
+    "k": "big",
+    "sm": "Educational, not a prediction",
+    "chip": "Send to a skeptic"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Myth vs Fact",
+   "h1": "Rahu and Ketu are<br><em>not</em> evil planets",
+   "sub": "",
+   "swipe": "→"
+  },
+  {
+   "h2": "They are <em>lunar nodes</em>: points where the Moon's orbit crosses the Sun's path in the sky"
+  },
+  {
+   "h2": "Rahu is linked to <em>craving</em>. Ketu to <em>detachment</em>"
+  },
+  {
+   "h2": "Whether they help depends on house, sign and dasha"
+  },
+  {
+   "icon": "moon",
+   "h2": "They are <em>amplifiers</em>,<br>not curses",
+   "body": "Send to a skeptic",
+   "handle": "@astroreeti"
+  }
+ ]
+}
