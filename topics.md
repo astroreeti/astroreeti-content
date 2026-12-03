@@ -185,33 +185,33 @@ Note: from 2026-07-21 all content is HINDI (Devanagari). Follow calendar.json.
 | 2026-11-21 | morning | DD | Raja Yoga in an ordinary chart (English, no named person) (reel) |
 | 2026-11-22 | morning | DD | Sun bias: all-in on prestige (English) — no yoga guarantees wealth (reel) |
 | 2026-11-22 | evening | DD | Venus bias: comfort over the plan (English) — no yoga guarantees wealth (reel) |
-| 2026-12-04 | evening | v2 | rashi — चंद्र मेष राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-05 | morning | v2 | chart — What is a Lagna? The first thing to (reel, 15-25s) |
-| 2026-12-06 | evening | v2 | surya — कुंडली में सूर्य कमज़ोर है या मज़बूत? ऐसे (reel, 15-25s) |
-| 2026-12-07 | evening | v2 | reallife — शादी में देरी क्यों? कुंडली में ये 3 (reel, 15-25s) |
-| 2026-12-08 | evening | v2 | rashi — चंद्र वृषभ राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-09 | evening | v2 | myth — Myth: Mangal Dosha ruins marriage. The fuller picture (reel, 15-25s) |
-| 2026-12-10 | evening | v2 | katha — अश्विनी नक्षत्र की कथा 🪔 (पुराण कथा के (reel, 15-25s) |
-| 2026-12-11 | evening | v2 | rashi — चंद्र मिथुन राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-12 | morning | v2 | chart — Sun sign vs Moon sign: which describes you (reel, 15-25s) |
-| 2026-12-13 | evening | v2 | rashi — चंद्र कर्क राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-14 | evening | v2 | reallife — नौकरी में ठहराव? दसवें भाव से समझें 💼 (reel, 15-25s) |
-| 2026-12-15 | evening | v2 | rashi — चंद्र सिंह राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-16 | evening | v2 | myth — Saturn is not a villain. Here is how (reel, 15-25s) |
-| 2026-12-17 | evening | v2 | katha — भरणी नक्षत्र की कथा 🪔 (पुराण कथा के (reel, 15-25s) |
-| 2026-12-18 | evening | v2 | rashi — चंद्र कन्या राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-19 | morning | v2 | chart — How to read your Mahadasha in 3 steps (reel, 15-25s) |
-| 2026-12-20 | evening | v2 | rashi — चंद्र तुला राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-21 | evening | v2 | reallife — पैसा टिकता क्यों नहीं? 2, 11 और 12वें (reel, 15-25s) |
-| 2026-12-22 | evening | v2 | rashi — चंद्र वृश्चिक राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-23 | evening | v2 | myth — Rahu and Ketu are not evil. What they (reel, 15-25s) |
-| 2026-12-24 | evening | v2 | katha — कृत्तिका नक्षत्र की कथा 🪔 (पुराण कथा के (reel, 15-25s) |
-| 2026-12-25 | evening | v2 | rashi — चंद्र धनु राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-26 | morning | v2 | chart — 3 checks to read your career in your (reel, 15-25s) |
-| 2026-12-27 | evening | v2 | rashi — चंद्र मकर राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-28 | evening | v2 | reallife — 2027 से पहले एक काम: अपनी महादशा पता (reel, 15-25s) |
-| 2026-12-29 | evening | v2 | rashi — चंद्र कुंभ राशि में हो तो ये 3 (reel, 15-25s) |
-| 2026-12-30 | evening | v2 | myth — Why your daily horoscope is not your Kundli (reel, 15-25s) |
-| 2026-12-31 | evening | v2 | katha — रोहिणी नक्षत्र की कथा 🪔 (पुराण कथा के (reel, 15-25s) |
-| 2027-01-01 | evening | v2 | rashi — चंद्र मीन राशि में हो तो ये 3 (reel, 15-25s) |
-| 2027-01-02 | morning | v2 | chart — 4 red flags of bad astrology 🚩 (reel, 15-25s) |
+| 2026-12-04 | evening | RL | problem-led (marriage): शादी में देरी हो रही है?कारण सिर्फ़ एक ग्रह नहीं (reel, ~30s) |
+| 2026-12-05 | morning | RL | problem-led (family): Parents againstyour choice of partner? (reel, ~30s) |
+| 2026-12-06 | evening | RL | problem-led (money): कमाई ठीक है,फिर भी बचत नहीं होती? (reel, ~30s) |
+| 2026-12-07 | evening | RL | problem-led (marriage): पति-पत्नी मेंरोज़ झगड़ा क्यों होता है? (reel, ~30s) |
+| 2026-12-08 | evening | RL | problem-led (career): नौकरी में बॉस सेनहीं बन रही? (reel, ~30s) |
+| 2026-12-09 | evening | RL | problem-led (money): Business losses.Quit or push on? (reel, ~30s) |
+| 2026-12-10 | evening | RL | problem-led (family): ससुराल मेंतनाव रहता है? (reel, ~30s) |
+| 2026-12-11 | evening | RL | problem-led (health): बार-बार बीमार पड़ते हैंया लगातार तनाव? (reel, ~30s) |
+| 2026-12-12 | morning | RL | problem-led (marriage): 36 of 36 matched.Still unhappy? (reel, ~30s) |
+| 2026-12-13 | evening | RL | problem-led (child): संतान सुख मेंदेरी हो रही है? (reel, ~30s) |
+| 2026-12-14 | evening | RL | problem-led (career): करियर बदलनाचाहिए या नहीं? (reel, ~30s) |
+| 2026-12-15 | evening | RL | problem-led (mind): रात को नींद नहीं आती,मन अशांत रहता है? (reel, ~30s) |
+| 2026-12-16 | evening | RL | problem-led (family): Fighting siblingsover property? (reel, ~30s) |
+| 2026-12-17 | evening | RL | problem-led (money): कर्ज़ सेकैसे निकलें? (reel, ~30s) |
+| 2026-12-18 | evening | RL | problem-led (marriage): रिश्ते बार-बार टूटतेक्यों हैं? (reel, ~30s) |
+| 2026-12-19 | morning | RL | problem-led (career): Same job for years?Stuck or settled? (reel, ~30s) |
+| 2026-12-20 | evening | RL | problem-led (family): पिता से दूरीया मनमुटाव है? (reel, ~30s) |
+| 2026-12-21 | evening | RL | problem-led (money): बिज़नेस में लगातार नुकसानहो रहा है? (reel, ~30s) |
+| 2026-12-22 | evening | RL | problem-led (marriage): प्रेम विवाह होगाया अरेंज? (reel, ~30s) |
+| 2026-12-23 | evening | RL | problem-led (health): Always exhausted?Burnout or something else? (reel, ~30s) |
+| 2026-12-24 | evening | RL | problem-led (money): घर या ज़मीनकब खरीदें? (reel, ~30s) |
+| 2026-12-25 | evening | RL | problem-led (child): बच्चा बात नहीं मानता,ज़िद करता है? (reel, ~30s) |
+| 2026-12-26 | morning | RL | problem-led (career): Move abroador stay home? (reel, ~30s) |
+| 2026-12-27 | evening | RL | problem-led (marriage): अलगाव के बादनई शुरुआत हो सकती है? (reel, ~30s) |
+| 2026-12-28 | evening | RL | problem-led (career): सरकारी नौकरी याप्राइवेट? (reel, ~30s) |
+| 2026-12-29 | evening | RL | problem-led (family): घर में हमेशा अशांतिऔर क्लेश रहता है? (reel, ~30s) |
+| 2026-12-30 | evening | RL | problem-led (mind): Overthinkingevery little thing? (reel, ~30s) |
+| 2026-12-31 | evening | RL | problem-led (general): 2027 मेंक्या बदलें? (reel, ~30s) |
+| 2027-01-01 | evening | RL | problem-led (money): नया साल,पैसों का नया नियम (reel, ~30s) |
+| 2027-01-02 | morning | RL | problem-led (marriage): 3 questions beforeyou say yes to marriage (reel, ~30s) |

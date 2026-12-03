@@ -1,55 +1,68 @@
 {
- "topic": "Rahu and Ketu are not evil. What they really are 🌑",
+ "topic": "Always exhausted?Burnout or something else?",
  "style": "v2",
  "v2": {
   "bg": "teal",
+  "scene": "health",
   "beats": [
    {
-    "t": "Rahu and Ketu are<br><em>not</em> evil planets",
+    "t": "Always <em>exhausted?</em><br>Burnout or something else?",
     "k": "hook",
-    "kicker": "Myth vs Fact"
+    "kicker": "Health"
    },
    {
-    "t": "They are <em>lunar nodes</em>: points where the Moon's orbit crosses the Sun's path in the sky",
+    "t": "In Jyotish the <em>6th house</em> links to daily routine and health habits",
     "k": "line"
    },
    {
-    "t": "Rahu is linked to <em>craving</em>. Ketu to <em>detachment</em>",
+    "t": "The <em>Moon</em> shows mind and energy, <em>Saturn</em> your workload",
     "k": "line"
    },
    {
-    "t": "Whether they help depends on house, sign and dasha",
+    "t": "But fatigue can be <em>medical</em>: thyroid, iron, sleep",
     "k": "line"
    },
    {
-    "t": "They are <em>amplifiers</em>,<br>not curses",
+    "t": "See a doctor <em>first</em> and get the basic tests",
+    "k": "line"
+   },
+   {
+    "t": "Then fix the routine: sleep, food, one rest day",
+    "k": "line"
+   },
+   {
+    "t": "Check the <em>body</em> first.<br>The chart second",
     "k": "big",
-    "sm": "Educational, not a prediction",
-    "chip": "Send to a skeptic"
+    "chip": "Save this",
+    "sm": "Astrology is not diagnosis or treatment. See a doctor"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Myth vs Fact",
-   "h1": "Rahu and Ketu are<br><em>not</em> evil planets",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Health",
+   "h1": "Always <em>exhausted?</em><br>Burnout or something else?"
   },
   {
-   "h2": "They are <em>lunar nodes</em>: points where the Moon's orbit crosses the Sun's path in the sky"
+   "h2": "In Jyotish the <em>6th house</em> links to daily routine and health habits"
   },
   {
-   "h2": "Rahu is linked to <em>craving</em>. Ketu to <em>detachment</em>"
+   "h2": "The <em>Moon</em> shows mind and energy, <em>Saturn</em> your workload"
   },
   {
-   "h2": "Whether they help depends on house, sign and dasha"
+   "h2": "But fatigue can be <em>medical</em>: thyroid, iron, sleep"
+  },
+  {
+   "h2": "See a doctor <em>first</em> and get the basic tests"
+  },
+  {
+   "h2": "Then fix the routine: sleep, food, one rest day"
   },
   {
    "icon": "moon",
-   "h2": "They are <em>amplifiers</em>,<br>not curses",
-   "body": "Send to a skeptic",
+   "h2": "Check the <em>body</em> first.<br>The chart second",
+   "body": "Save this",
    "handle": "@astroreeti"
   }
  ]

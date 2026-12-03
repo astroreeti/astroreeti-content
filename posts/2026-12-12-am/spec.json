@@ -1,61 +1,68 @@
 {
- "topic": "Sun sign vs Moon sign: which describes you better? 🌙",
+ "topic": "36 of 36 matched.Still unhappy?",
  "style": "v2",
  "v2": {
-  "bg": "indigo",
+  "bg": "crimson",
+  "scene": "couple",
   "beats": [
    {
-    "t": "Sun sign or <em>Moon sign</em>?<br>Which one is you?",
+    "t": "36 of 36 matched.<br>Still <em>unhappy?</em>",
     "k": "hook",
-    "kicker": "Chart in 30 seconds"
+    "kicker": "Marriage"
    },
    {
-    "t": "Western astrology leans on the <em>Sun sign</em>",
+    "t": "Guna Milan (the 36-point match) compares <em>Moon placements</em> only",
     "k": "line"
    },
    {
-    "t": "Vedic astrology gives the <em>Moon sign (Rashi)</em> a central role",
+    "t": "It does not read each person's <em>7th house</em> or running dasha",
     "k": "line"
    },
    {
-    "t": "The Moon stands for mind, emotions and daily reactions",
+    "t": "It ignores <em>values, money habits and family expectations</em>",
     "k": "line"
    },
    {
-    "t": "Many people recognise themselves more in the Moon sign",
+    "t": "A high score is a <em>starting point</em>, not a guarantee",
     "k": "line"
    },
    {
-    "t": "Check both.<br><em>Moon first.</em>",
+    "t": "Talk money, children, family, work and space before the wedding",
+    "k": "line"
+   },
+   {
+    "t": "Match the <em>people</em>,<br>not just the points",
     "k": "big",
-    "chip": "Comment your Moon sign"
+    "chip": "Send to someone getting married",
+    "sm": "Guidance, not a prediction"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Chart in 30 seconds",
-   "h1": "Sun sign or <em>Moon sign</em>?<br>Which one is you?",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Marriage",
+   "h1": "36 of 36 matched.<br>Still <em>unhappy?</em>"
   },
   {
-   "h2": "Western astrology leans on the <em>Sun sign</em>"
+   "h2": "Guna Milan (the 36-point match) compares <em>Moon placements</em> only"
   },
   {
-   "h2": "Vedic astrology gives the <em>Moon sign (Rashi)</em> a central role"
+   "h2": "It does not read each person's <em>7th house</em> or running dasha"
   },
   {
-   "h2": "The Moon stands for mind, emotions and daily reactions"
+   "h2": "It ignores <em>values, money habits and family expectations</em>"
   },
   {
-   "h2": "Many people recognise themselves more in the Moon sign"
+   "h2": "A high score is a <em>starting point</em>, not a guarantee"
+  },
+  {
+   "h2": "Talk money, children, family, work and space before the wedding"
   },
   {
    "icon": "moon",
-   "h2": "Check both.<br><em>Moon first.</em>",
-   "body": "Comment your Moon sign",
+   "h2": "Match the <em>people</em>,<br>not just the points",
+   "body": "Send to someone getting married",
    "handle": "@astroreeti"
   }
  ]

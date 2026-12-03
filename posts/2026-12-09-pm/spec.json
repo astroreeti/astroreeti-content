@@ -1,55 +1,68 @@
 {
- "topic": "Myth: Mangal Dosha ruins marriage. The fuller picture 👇",
+ "topic": "Business losses.Quit or push on?",
  "style": "v2",
  "v2": {
   "bg": "teal",
+  "scene": "money",
   "beats": [
    {
-    "t": "Mangal Dosha means<br>a <em>bad marriage?</em><br>Not quite.",
+    "t": "Business losses.<br><em>Quit</em> or <em>push on?</em>",
     "k": "hook",
-    "kicker": "Myth vs Fact"
+    "kicker": "Money"
    },
    {
-    "t": "It is a placement of Mars in certain houses of the chart",
+    "t": "Jyotish reads the <em>10th house</em> for work and the <em>11th</em> for gains",
     "k": "line"
    },
    {
-    "t": "Classical texts describe <em>cancellations</em> (parihara) in many charts",
+    "t": "The <em>6th, 8th and 12th</em> show debt, sudden swings and drains",
     "k": "line"
    },
    {
-    "t": "The 7th house, Venus and Jupiter matter just as much",
+    "t": "The running <em>dasha</em> hints whether this is a building or a surviving phase",
     "k": "line"
    },
    {
-    "t": "Rule: never judge a chart<br>from <em>one placement</em>",
+    "t": "But no chart replaces your <em>cash flow numbers</em>",
+    "k": "line"
+   },
+   {
+    "t": "Cut costs, protect the core, <em>decide with numbers</em>",
+    "k": "line"
+   },
+   {
+    "t": "Use the chart for <em>timing</em>.<br>Use numbers for <em>decisions</em>",
     "k": "big",
-    "sm": "Educational, not a prediction",
-    "chip": "Send to someone who was scared by it"
+    "chip": "Save this",
+    "sm": "Not financial advice. No yoga guarantees wealth"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Myth vs Fact",
-   "h1": "Mangal Dosha means<br>a <em>bad marriage?</em><br>Not quite.",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Money",
+   "h1": "Business losses.<br><em>Quit</em> or <em>push on?</em>"
   },
   {
-   "h2": "It is a placement of Mars in certain houses of the chart"
+   "h2": "Jyotish reads the <em>10th house</em> for work and the <em>11th</em> for gains"
   },
   {
-   "h2": "Classical texts describe <em>cancellations</em> (parihara) in many charts"
+   "h2": "The <em>6th, 8th and 12th</em> show debt, sudden swings and drains"
   },
   {
-   "h2": "The 7th house, Venus and Jupiter matter just as much"
+   "h2": "The running <em>dasha</em> hints whether this is a building or a surviving phase"
+  },
+  {
+   "h2": "But no chart replaces your <em>cash flow numbers</em>"
+  },
+  {
+   "h2": "Cut costs, protect the core, <em>decide with numbers</em>"
   },
   {
    "icon": "moon",
-   "h2": "Rule: never judge a chart<br>from <em>one placement</em>",
-   "body": "Send to someone who was scared by it",
+   "h2": "Use the chart for <em>timing</em>.<br>Use numbers for <em>decisions</em>",
+   "body": "Save this",
    "handle": "@astroreeti"
   }
  ]

@@ -12,17 +12,27 @@ body{font-family:'PoppinsB',sans-serif;color:#fff;position:relative}
 .sm{font-family:'PoppinsM';font-size:34px;line-height:1.45;margin-top:28px;color:#F4EBD8;text-shadow:0 3px 14px rgba(0,0,0,.75)}
 em{font-style:normal;color:#FFD470}
 .chip{margin-top:38px;display:inline-block;padding:16px 34px;border-radius:60px;background:rgba(255,212,112,.95);color:#2a1a05;font-size:34px;text-shadow:none}
+body.sc #scene{position:absolute;left:60px;right:60px;top:160px;height:360px;display:flex;align-items:center;justify-content:center}
+body.sc #scene svg{width:100%;height:100%;filter:drop-shadow(0 6px 24px rgba(0,0,0,.5))}
+body.sc #stage{top:540px;bottom:300px;padding:0 50px}
+body.sc .hook{font-size:60px;line-height:1.26}
+body.sc .line{font-size:50px;line-height:1.32}
+body.sc .big{font-size:54px;line-height:1.28}
+body.sc .sm{font-size:28px;margin-top:18px}
+body.sc .chip{font-size:30px;margin-top:24px;padding:12px 28px}
+body.sc .kicker{font-size:28px;margin-bottom:14px}
 #top{position:absolute;left:0;right:0;top:0;height:150px}
 #bar{position:absolute;left:44px;right:44px;top:62px;height:6px;border-radius:3px;background:rgba(255,255,255,.22)}
 #fill{height:100%;width:0;border-radius:3px;background:#FFD470}
 #handle{position:absolute;left:44px;top:86px;font-family:'PoppinsM';font-size:24px;letter-spacing:.08em;color:rgba(255,255,255,.85);text-shadow:0 2px 8px rgba(0,0,0,.7)}
 </style></head><body>
 <div id="top"><div id="bar"><div id="fill"></div></div><div id="handle">@astroreeti</div></div>
-<div id="stage"></div>
+<div id="scene"></div><div id="stage"></div>
 <script>
 var BEATS=__BEATS__, TOTAL=BEATS.reduce(function(a,b){return a+b.ms},0);
 var STARTS=[],acc=0;BEATS.forEach(function(b){STARTS.push(acc);acc+=b.ms});
-var st=document.getElementById('stage'),fill=document.getElementById('fill'),cur=-1;
+if(__SCENE__!==''){document.body.className='sc';document.getElementById('scene').innerHTML=__SCENE__;}
+var sc=document.getElementById('scene');var st=document.getElementById('stage'),fill=document.getElementById('fill'),cur=-1;
 function c01(x){return x<0?0:x>1?1:x}
 function eo(p){return 1-Math.pow(1-p,3)}
 function ob(p){var c1=1.7,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)}
@@ -39,6 +49,7 @@ window.renderAtTime=function(t){
  }
  var out=i===BEATS.length-1?1:c01((b.ms-lt)/180);
  st.style.opacity=String(out);
+ if(sc){var sp=c01(t/700);sc.style.opacity=String(eo(sp));sc.style.transform='scale('+(0.9+0.1*eo(sp)+0.02*Math.sin(t/900))+')';}
  fill.style.width=(100*c01(t/TOTAL))+'%';
 };
 renderAtTime(0);

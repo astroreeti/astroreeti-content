@@ -1,61 +1,68 @@
 {
- "topic": "How to read your Mahadasha in 3 steps 🗓️",
+ "topic": "Same job for years?Stuck or settled?",
  "style": "v2",
  "v2": {
   "bg": "indigo",
+  "scene": "career",
   "beats": [
    {
-    "t": "Read your <em>Mahadasha</em><br>in 30 seconds",
+    "t": "Same job for <em>years?</em><br>Stuck or settled?",
     "k": "hook",
-    "kicker": "Chart in 30 seconds"
+    "kicker": "Career"
    },
    {
-    "t": "Dasha = a planetary period. A timeline of your chart",
+    "t": "The <em>10th house</em> shows career. <em>Saturn</em> shows slow, steady growth",
     "k": "line"
    },
    {
-    "t": "Step 1: find the planet running now (Mahadasha)",
+    "t": "Long plateaus often match a <em>Saturn or Ketu</em> phase in the dasha",
     "k": "line"
    },
    {
-    "t": "Step 2: find its house and sign in your chart",
+    "t": "Ask: am I <em>learning</em> here, or only repeating?",
     "k": "line"
    },
    {
-    "t": "Step 3: the topics of that house get the spotlight",
+    "t": "Pick one skill to build in the next 90 days",
     "k": "line"
    },
    {
-    "t": "A dasha is a <em>season</em>,<br>not a verdict",
+    "t": "Ask your manager for <em>bigger scope</em>, not just a raise",
+    "k": "line"
+   },
+   {
+    "t": "A plateau can be<br>a <em>runway</em>",
     "k": "big",
-    "chip": "Save this"
+    "chip": "Send to a colleague",
+    "sm": "Guidance, not a prediction"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Chart in 30 seconds",
-   "h1": "Read your <em>Mahadasha</em><br>in 30 seconds",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Career",
+   "h1": "Same job for <em>years?</em><br>Stuck or settled?"
   },
   {
-   "h2": "Dasha = a planetary period. A timeline of your chart"
+   "h2": "The <em>10th house</em> shows career. <em>Saturn</em> shows slow, steady growth"
   },
   {
-   "h2": "Step 1: find the planet running now (Mahadasha)"
+   "h2": "Long plateaus often match a <em>Saturn or Ketu</em> phase in the dasha"
   },
   {
-   "h2": "Step 2: find its house and sign in your chart"
+   "h2": "Ask: am I <em>learning</em> here, or only repeating?"
   },
   {
-   "h2": "Step 3: the topics of that house get the spotlight"
+   "h2": "Pick one skill to build in the next 90 days"
+  },
+  {
+   "h2": "Ask your manager for <em>bigger scope</em>, not just a raise"
   },
   {
    "icon": "moon",
-   "h2": "A dasha is a <em>season</em>,<br>not a verdict",
-   "body": "Save this",
+   "h2": "A plateau can be<br>a <em>runway</em>",
+   "body": "Send to a colleague",
    "handle": "@astroreeti"
   }
  ]

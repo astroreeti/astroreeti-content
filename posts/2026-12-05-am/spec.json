@@ -1,61 +1,68 @@
 {
- "topic": "What is a Lagna? The first thing to know about your chart 🔭",
+ "topic": "Parents againstyour choice of partner?",
  "style": "v2",
  "v2": {
-  "bg": "indigo",
+  "bg": "teal",
+  "scene": "family",
   "beats": [
    {
-    "t": "Find your <em>Lagna</em><br>(ascendant)<br>in 10 seconds",
+    "t": "Parents against<br>your <em>choice of partner?</em>",
     "k": "hook",
-    "kicker": "Chart in 30 seconds"
+    "kicker": "Family"
    },
    {
-    "t": "Lagna = the sign rising on the eastern horizon at your birth time",
+    "t": "First, <em>breathe</em>. A chart can show friction, not who is right",
     "k": "line"
    },
    {
-    "t": "It sets your 1st house, and all 12 houses follow",
+    "t": "The <em>4th house</em> shows home and parents. The <em>7th</em> shows your partner",
     "k": "line"
    },
    {
-    "t": "Change the birth time by a few hours and <em>Lagna can change</em>",
+    "t": "Saturn and Mars are the usual planets of delay and conflict",
     "k": "line"
    },
    {
-    "t": "That is why exact birth time matters",
+    "t": "One rule: <em>talk before you decide</em>",
     "k": "line"
    },
    {
-    "t": "Know your <em>Lagna</em><br>before anything else",
+    "t": "Bring both families to one table, calmly, with facts",
+    "k": "line"
+   },
+   {
+    "t": "A chart can show the <em>friction</em>.<br>You choose the response",
     "k": "big",
-    "chip": "Comment your Lagna"
+    "chip": "Send to someone who needs this",
+    "sm": "Guidance, not a prediction"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Chart in 30 seconds",
-   "h1": "Find your <em>Lagna</em><br>(ascendant)<br>in 10 seconds",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Family",
+   "h1": "Parents against<br>your <em>choice of partner?</em>"
   },
   {
-   "h2": "Lagna = the sign rising on the eastern horizon at your birth time"
+   "h2": "First, <em>breathe</em>. A chart can show friction, not who is right"
   },
   {
-   "h2": "It sets your 1st house, and all 12 houses follow"
+   "h2": "The <em>4th house</em> shows home and parents. The <em>7th</em> shows your partner"
   },
   {
-   "h2": "Change the birth time by a few hours and <em>Lagna can change</em>"
+   "h2": "Saturn and Mars are the usual planets of delay and conflict"
   },
   {
-   "h2": "That is why exact birth time matters"
+   "h2": "One rule: <em>talk before you decide</em>"
+  },
+  {
+   "h2": "Bring both families to one table, calmly, with facts"
   },
   {
    "icon": "moon",
-   "h2": "Know your <em>Lagna</em><br>before anything else",
-   "body": "Comment your Lagna",
+   "h2": "A chart can show the <em>friction</em>.<br>You choose the response",
+   "body": "Send to someone who needs this",
    "handle": "@astroreeti"
   }
  ]

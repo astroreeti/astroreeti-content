@@ -1,61 +1,67 @@
 {
- "topic": "Saturn is not a villain. Here is how Jyotish actually frames Shani 🪐",
+ "topic": "Fighting siblingsover property?",
  "style": "v2",
  "v2": {
-  "bg": "teal",
+  "bg": "saffron",
+  "scene": "home",
   "beats": [
    {
-    "t": "Is Saturn really<br>a <em>punisher?</em>",
+    "t": "Fighting siblings<br>over <em>property?</em>",
     "k": "hook",
-    "kicker": "Myth vs Fact"
+    "kicker": "Family"
    },
    {
-    "t": "In Jyotish, Shani stands for <em>discipline, time and consequences</em>",
+    "t": "The <em>3rd house</em> shows siblings. The <em>4th</em> shows home and land",
     "k": "line"
    },
    {
-    "t": "It rewards steady work and honesty",
+    "t": "Mars is the usual planet of land and conflict",
     "k": "line"
    },
    {
-    "t": "Hard periods often push you to <em>restructure</em>, not just to suffer",
+    "t": "Disputes often grow from <em>unsaid expectations</em>, not only the property",
     "k": "line"
    },
    {
-    "t": "How it feels depends on Saturn's house and strength in <em>your</em> chart",
+    "t": "Put everything in <em>writing</em> and use a neutral mediator",
     "k": "line"
    },
    {
-    "t": "Saturn is a <em>teacher</em>,<br>not a villain",
+    "t": "Legal paperwork first. Astrology second",
+    "k": "line"
+   },
+   {
+    "t": "A chart shows <em>tension</em>.<br>Documents solve it",
     "k": "big",
-    "sm": "Educational, not a prediction",
-    "chip": "Save this"
+    "chip": "Save this",
+    "sm": "Not legal advice"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Myth vs Fact",
-   "h1": "Is Saturn really<br>a <em>punisher?</em>",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Family",
+   "h1": "Fighting siblings<br>over <em>property?</em>"
   },
   {
-   "h2": "In Jyotish, Shani stands for <em>discipline, time and consequences</em>"
+   "h2": "The <em>3rd house</em> shows siblings. The <em>4th</em> shows home and land"
   },
   {
-   "h2": "It rewards steady work and honesty"
+   "h2": "Mars is the usual planet of land and conflict"
   },
   {
-   "h2": "Hard periods often push you to <em>restructure</em>, not just to suffer"
+   "h2": "Disputes often grow from <em>unsaid expectations</em>, not only the property"
   },
   {
-   "h2": "How it feels depends on Saturn's house and strength in <em>your</em> chart"
+   "h2": "Put everything in <em>writing</em> and use a neutral mediator"
+  },
+  {
+   "h2": "Legal paperwork first. Astrology second"
   },
   {
    "icon": "moon",
-   "h2": "Saturn is a <em>teacher</em>,<br>not a villain",
+   "h2": "A chart shows <em>tension</em>.<br>Documents solve it",
    "body": "Save this",
    "handle": "@astroreeti"
   }

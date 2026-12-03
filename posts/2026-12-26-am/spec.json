@@ -1,53 +1,67 @@
 {
- "topic": "3 checks to read your career in your chart 💼",
+ "topic": "Move abroador stay home?",
  "style": "v2",
  "v2": {
   "bg": "indigo",
+  "scene": "globe",
   "beats": [
    {
-    "t": "3 checks for your<br><em>10th house</em> (career)",
+    "t": "Move <em>abroad</em><br>or stay home?",
     "k": "hook",
-    "kicker": "Chart in 30 seconds"
+    "kicker": "Career"
    },
    {
-    "t": "1. Which sign sits on the 10th house?",
+    "t": "The <em>12th house</em> and <em>Rahu</em> are the usual signs of foreign links",
     "k": "line"
    },
    {
-    "t": "2. Where is the 10th lord placed?",
+    "t": "The <em>9th house</em> shows long journeys and fortune",
     "k": "line"
    },
    {
-    "t": "3. What does the <em>D-10</em> (career chart) say?",
+    "t": "Check the running dasha: a <em>moving</em> or a <em>settling</em> phase?",
     "k": "line"
    },
    {
-    "t": "Career is read<br>in <em>layers</em>",
+    "t": "Visa rules and savings decide more than any chart",
+    "k": "line"
+   },
+   {
+    "t": "Run a <em>6-month plan</em>: documents, funds, one job lead",
+    "k": "line"
+   },
+   {
+    "t": "Let the chart add <em>timing</em>.<br>Let facts decide",
     "k": "big",
-    "chip": "Save this"
+    "chip": "Save this",
+    "sm": "Guidance, not a prediction"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Chart in 30 seconds",
-   "h1": "3 checks for your<br><em>10th house</em> (career)",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Career",
+   "h1": "Move <em>abroad</em><br>or stay home?"
   },
   {
-   "h2": "1. Which sign sits on the 10th house?"
+   "h2": "The <em>12th house</em> and <em>Rahu</em> are the usual signs of foreign links"
   },
   {
-   "h2": "2. Where is the 10th lord placed?"
+   "h2": "The <em>9th house</em> shows long journeys and fortune"
   },
   {
-   "h2": "3. What does the <em>D-10</em> (career chart) say?"
+   "h2": "Check the running dasha: a <em>moving</em> or a <em>settling</em> phase?"
+  },
+  {
+   "h2": "Visa rules and savings decide more than any chart"
+  },
+  {
+   "h2": "Run a <em>6-month plan</em>: documents, funds, one job lead"
   },
   {
    "icon": "moon",
-   "h2": "Career is read<br>in <em>layers</em>",
+   "h2": "Let the chart add <em>timing</em>.<br>Let facts decide",
    "body": "Save this",
    "handle": "@astroreeti"
   }

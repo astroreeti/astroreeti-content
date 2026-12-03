@@ -1,62 +1,68 @@
 {
- "topic": "Why your daily horoscope is not your Kundli 📰",
+ "topic": "Overthinkingevery little thing?",
  "style": "v2",
  "v2": {
-  "bg": "teal",
+  "bg": "indigo",
+  "scene": "mind",
   "beats": [
    {
-    "t": "Your newspaper horoscope<br>is <em>not</em> your Kundli",
+    "t": "Overthinking<br><em>every little thing?</em>",
     "k": "hook",
-    "kicker": "Myth vs Fact"
+    "kicker": "Mind"
    },
    {
-    "t": "It usually uses only one sign, so a twelfth of the world gets the <em>same line</em>",
+    "t": "The <em>Moon</em> shows how your mind processes emotion",
     "k": "line"
    },
    {
-    "t": "A Kundli uses your exact birth <em>date, time and place</em>",
+    "t": "<em>Mercury</em> shows how you analyse and worry",
     "k": "line"
    },
    {
-    "t": "That gives your Lagna, your houses and your dasha",
+    "t": "Mercury-Moon strain can mean a <em>busy mind</em> that struggles to rest",
     "k": "line"
    },
    {
-    "t": "Same sign, <em>very different</em> charts",
+    "t": "Try this: write the worry down, then write <em>one next step</em>",
     "k": "line"
    },
    {
-    "t": "Specific beats generic,<br><em>every time</em>",
+    "t": "If anxiety is constant, <em>talk to a professional</em>",
+    "k": "line"
+   },
+   {
+    "t": "A busy mind needs<br><em>structure</em>, not blame",
     "k": "big",
-    "sm": "Educational",
-    "chip": "Save this"
+    "chip": "Send to a friend",
+    "sm": "Astrology is not diagnosis or treatment"
    }
   ]
  },
  "slides": [
   {
    "icon": "star",
-   "eyebrow": "Myth vs Fact",
-   "h1": "Your newspaper horoscope<br>is <em>not</em> your Kundli",
-   "sub": "",
-   "swipe": "→"
+   "eyebrow": "Mind",
+   "h1": "Overthinking<br><em>every little thing?</em>"
   },
   {
-   "h2": "It usually uses only one sign, so a twelfth of the world gets the <em>same line</em>"
+   "h2": "The <em>Moon</em> shows how your mind processes emotion"
   },
   {
-   "h2": "A Kundli uses your exact birth <em>date, time and place</em>"
+   "h2": "<em>Mercury</em> shows how you analyse and worry"
   },
   {
-   "h2": "That gives your Lagna, your houses and your dasha"
+   "h2": "Mercury-Moon strain can mean a <em>busy mind</em> that struggles to rest"
   },
   {
-   "h2": "Same sign, <em>very different</em> charts"
+   "h2": "Try this: write the worry down, then write <em>one next step</em>"
+  },
+  {
+   "h2": "If anxiety is constant, <em>talk to a professional</em>"
   },
   {
    "icon": "moon",
-   "h2": "Specific beats generic,<br><em>every time</em>",
-   "body": "Save this",
+   "h2": "A busy mind needs<br><em>structure</em>, not blame",
+   "body": "Send to a friend",
    "handle": "@astroreeti"
   }
  ]

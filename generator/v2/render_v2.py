@@ -6,6 +6,7 @@ from playwright.sync_api import sync_playwright
 FPS=24; W,H=720,1280
 HERE=pathlib.Path(__file__).resolve().parent
 ASSETS=HERE/"assets"            # bg_<name>.mp4 + music_<name>.m4a
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent)); import scenes as SC
 TAG=re.compile(r"<[^>]+>")
 def beat_html(b,first):
     out=[]
@@ -15,19 +16,20 @@ def beat_html(b,first):
     if b.get("sm"): out.append(f'<div class="sm">{b["sm"]}</div>')
     if b.get("chip"): out.append(f'<div class="chip">{b["chip"]}</div>')
     return "".join(out)
+SPEC_V2={}
 def secs(b,first):
     words=len(TAG.sub(" "," ".join(str(b.get(k,"")) for k in ("kicker","t","sm","chip"))).split())
-    return max(2.2 if not first else 2.4, min(5.2, words/2.7+1.0))
+    return max(3.2, min(5.4, words/2.6+1.2)) if 'scene' in SPEC_V2 else max(2.2 if not first else 2.4, min(5.2, words/2.7+1.0))
 def main(post):
     post=pathlib.Path(post); spec=json.loads((post/"spec.json").read_text())
-    v2=spec["v2"]; beats=v2["beats"]; bgname=v2.get("bg","indigo")
+    v2=spec["v2"]; SPEC_V2.clear(); SPEC_V2.update(v2); beats=v2["beats"]; bgname=v2.get("bg","indigo")
     durs=[secs(b,i==0) for i,b in enumerate(beats)]
     total=sum(durs)
     assert 12<=total<=40, f"total {total:.1f}s out of range"
     for b in beats:
         if b.get("kicker"): pass
     payload=[{"html":beat_html(b,i==0),"ms":int(durs[i]*1000),"kicker":bool(b.get("kicker"))} for i,b in enumerate(beats)]
-    tpl=(HERE/"template_v2.html").read_text().replace("__FONTDIR__",str((HERE.parent/"fonts").resolve())).replace("__BEATS__",json.dumps(payload))
+    tpl=(HERE/"template_v2.html").read_text().replace("__FONTDIR__",str((HERE.parent/"fonts").resolve())).replace("__BEATS__",json.dumps(payload)).replace("__SCENE__",json.dumps(SC.S.get(v2.get("scene",""),"")))
     hf=post/"_v2.html"; hf.write_text(tpl); fr=post/"_frames"; fr.mkdir(exist_ok=True)
     n=int(round(total*FPS))
     with sync_playwright() as p:
