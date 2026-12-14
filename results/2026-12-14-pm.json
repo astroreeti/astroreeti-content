@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14-pm",
+  "format": "reel",
+  "attempts": 1,
+  "status": "published",
+  "media_id": "18051544706834781",
+  "permalink": "https://www.instagram.com/reel/Dg7Q6LCBZ8m/",
+  "facebook": {
+    "status": "published",
+    "post_id": "1836286397593356"
+  },
+  "youtube": {
+    "status": "published",
+    "video_id": "lIICrm3bjBY",
+    "permalink": "https://youtube.com/shorts/lIICrm3bjBY",
+    "thumbnail": {
+      "ok": true,
+      "attempts": 1,
+      "file": "yt_thumb.jpg"
+    }
+  }
+}
