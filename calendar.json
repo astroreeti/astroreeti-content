@@ -2228,6 +2228,52 @@
     "topic": "3 questions beforeyou say yes to marriage",
     "format": "v2"
    }
+  },
+  {
+   "day": 235,
+   "date": "2027-01-03",
+   "evening": {
+    "pillar": "RL",
+    "theme": "health",
+    "lang": "hi",
+    "topic": "बार-बार चोट या दुर्घटना हो जाती है?",
+    "format": "v2",
+    "guard": "health-disclaimer"
+   }
+  },
+  {
+   "day": 236,
+   "date": "2027-01-04",
+   "evening": {
+    "pillar": "RL",
+    "theme": "child",
+    "lang": "hi",
+    "topic": "पढ़ाई में मन नहीं लगता बच्चे का?",
+    "format": "v2"
+   }
+  },
+  {
+   "day": 237,
+   "date": "2027-01-05",
+   "evening": {
+    "pillar": "RL",
+    "theme": "mind",
+    "lang": "hi",
+    "topic": "छोटी-छोटी बातों पर गुस्सा आ जाता है?",
+    "format": "v2"
+   }
+  },
+  {
+   "day": 238,
+   "date": "2027-01-06",
+   "evening": {
+    "pillar": "RL",
+    "theme": "money",
+    "lang": "en",
+    "topic": "Saving money but it never grows?",
+    "format": "v2",
+    "guard": "no-wealth-guarantee"
+   }
   }
  ],
  "note": "Extended 2026-08-13 to cover 2026-08-26 -> 2026-11-25. Four standing themes own Mon-Thu; Friday morning is the verified transit slot; Saturday is a single morning post; Sunday evening finishes the 27-episode Nakshatra Katha serial. Evening slots switch to English on 2026-08-26. Regenerate with scripts/extend_calendar.py.",

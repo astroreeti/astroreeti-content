@@ -1,0 +1,81 @@
+{
+ "topic": "Saving money but it never grows?",
+ "style": "v2",
+ "v2": {
+  "bg": "teal",
+  "scene": "money",
+  "beats": [
+   {
+    "t": "Saving money,<br><em>but it never grows?</em>",
+    "k": "hook",
+    "kicker": "Money"
+   },
+   {
+    "t": "The <em>2nd house</em> shows accumulated wealth",
+    "k": "line"
+   },
+   {
+    "t": "The <em>11th house</em> shows gains and income growth",
+    "k": "line"
+   },
+   {
+    "t": "A weak link between them can mean <em>steady saving, slow growth</em>",
+    "k": "line"
+   },
+   {
+    "t": "A <em>Saturn dasha</em> often means patience, not stagnation",
+    "k": "line"
+   },
+   {
+    "t": "A chart shows timing — <em>your allocation</em> decides the growth",
+    "k": "line"
+   },
+   {
+    "t": "Use the chart for <em>timing</em>.<br>Use a plan for <em>growth</em>",
+    "k": "big",
+    "chip": "Save this",
+    "sm": "Not financial advice"
+   },
+   {
+    "t": "Get your <em>free AI Kundli</em>",
+    "k": "big",
+    "cta": true,
+    "qr": true,
+    "sm": "on the AstroReeti app",
+    "handle": "@astroreeti"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "icon": "star",
+   "eyebrow": "Money",
+   "h1": "Saving money,<br><em>but it never grows?</em>"
+  },
+  {
+   "h2": "The <em>2nd house</em> shows accumulated wealth"
+  },
+  {
+   "h2": "The <em>11th house</em> shows gains and income growth"
+  },
+  {
+   "h2": "A weak link between them can mean <em>steady saving, slow growth</em>"
+  },
+  {
+   "h2": "A <em>Saturn dasha</em> often means patience, not stagnation"
+  },
+  {
+   "h2": "A chart shows timing — <em>your allocation</em> decides the growth"
+  },
+  {
+   "h2": "Use the chart for <em>timing</em>.<br>Use a plan for <em>growth</em>"
+  },
+  {
+   "icon": "moon",
+   "h2": "Get your <em>free AI Kundli</em>",
+   "body": "on the AstroReeti app",
+   "handle": "@astroreeti",
+   "qr": true
+  }
+ ]
+}

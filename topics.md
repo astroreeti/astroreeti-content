@@ -215,3 +215,7 @@ Note: from 2026-07-21 all content is HINDI (Devanagari). Follow calendar.json.
 | 2026-12-31 | evening | RL | problem-led (general): 2027 मेंक्या बदलें? (reel, ~30s) |
 | 2027-01-01 | evening | RL | problem-led (money): नया साल,पैसों का नया नियम (reel, ~30s) |
 | 2027-01-02 | morning | RL | problem-led (marriage): 3 questions beforeyou say yes to marriage (reel, ~30s) |
+| 2027-01-03 | evening | RL | problem-led (health): बार-बार चोट या दुर्घटना हो जाती है? (reel, ~30s) |
+| 2027-01-04 | evening | RL | problem-led (child): पढ़ाई में मन नहीं लगता बच्चे का? (reel, ~30s) |
+| 2027-01-05 | evening | RL | problem-led (mind): छोटी-छोटी बातों पर गुस्सा आ जाता है? (reel, ~30s) |
+| 2027-01-06 | evening | RL | problem-led (money): Saving money but it never grows? (reel, ~30s) |
